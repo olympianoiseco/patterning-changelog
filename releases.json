@@ -1,5 +1,17 @@
 [
  {
+  "app": "p3",
+  "version": "3.3",
+  "released": "2026-11-10",
+  "notes": "• Trigger conditions: set a step to play only on certain passes of the loop. Requested by the Patterning community.\n• Undo and redo, with a history of your changes\n• Shift: move a loop's steps one step at a time\n• Full screen: switch patterns from a row of tiles with mini previews\n• Pattern previews in the PATTERNS and TIMELINE editors and on the record pads\n• Mixer: a moving pulse line for each track\n• Pen tools: tap to switch between pen and eraser, touch and hold for pen echo\n• Samples in Dropbox or iCloud folders now download before they load\n• Plugin fixes: Fill plays every time, several instances stay in time, and host parameters read correctly"
+ },
+ {
+  "app": "ps",
+  "version": "3.3",
+  "released": "2026-11-10",
+  "notes": "• Undo and redo\n• Trigger conditions: set a step to play only on certain passes of the loop. Requested by the Patterning community.\n• Shift: move a loop's steps one step at a time\n• Per-loop swing: swing just one part (Patterning Studio)"
+ },
+ {
   "app": "ps",
   "version": "3.1.2",
   "released": "2026-09-29",
