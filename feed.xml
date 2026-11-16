@@ -11,14 +11,18 @@
 <id>https://olympianoiseco.github.io/patterning-changelog/#p3-3.3</id>
 <link href="https://olympianoiseco.github.io/patterning-changelog/p3.html#p3-3.3"/>
 <updated>2026-11-10T00:00:00Z</updated>
-<content type="html">&lt;ul&gt;&lt;li&gt;Trigger conditions: set a step to play only on certain passes of the loop. Requested by the Patterning community.&lt;/li&gt;&lt;li&gt;Undo and redo, with a history of your changes&lt;/li&gt;&lt;li&gt;Shift: move a loop&amp;#x27;s steps one step at a time&lt;/li&gt;&lt;li&gt;Full screen: switch patterns from a row of tiles with mini previews&lt;/li&gt;&lt;li&gt;Pattern previews in the PATTERNS and TIMELINE editors and on the record pads&lt;/li&gt;&lt;li&gt;Mixer: a moving pulse line for each track&lt;/li&gt;&lt;li&gt;Pen tools: tap to switch between pen and eraser, touch and hold for pen echo&lt;/li&gt;&lt;li&gt;Samples in Dropbox or iCloud folders now download before they load&lt;/li&gt;&lt;li&gt;Plugin fixes: Fill plays every time, several instances stay in time, and host parameters read correctly&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;section class=&quot;features&quot;&gt;&lt;h4&gt;New features&lt;/h4&gt;
+&lt;ul class=&quot;feature-list&quot;&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Trigger conditions&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;set a step to play only on certain passes of the loop. Requested by the Patterning community.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Undo and redo, with a history of your changes&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Shift&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;move a loop&amp;#x27;s steps one step at a time&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Full screen&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;switch patterns from a row of tiles with mini previews&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Pattern previews in the PATTERNS and TIMELINE editors and on the record pads&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Mixer&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;a moving pulse line for each track&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Pen tools&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;tap to switch between pen and eraser, touch and hold for pen echo&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;fixes&quot;&gt;&lt;h4&gt;Bug fixes&lt;/h4&gt;
+&lt;ul&gt;&lt;li&gt;Samples in Dropbox or iCloud folders now download before they load&lt;/li&gt;&lt;li&gt;Plugins: Fill plays every time, several instances stay in time, and host parameters read correctly&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;</content>
 </entry>
 <entry>
 <title>Patterning (iPhone) 3.3</title>
 <id>https://olympianoiseco.github.io/patterning-changelog/#ps-3.3</id>
 <link href="https://olympianoiseco.github.io/patterning-changelog/ps.html#ps-3.3"/>
 <updated>2026-11-10T00:00:00Z</updated>
-<content type="html">&lt;ul&gt;&lt;li&gt;Undo and redo&lt;/li&gt;&lt;li&gt;Trigger conditions: set a step to play only on certain passes of the loop. Requested by the Patterning community.&lt;/li&gt;&lt;li&gt;Shift: move a loop&amp;#x27;s steps one step at a time&lt;/li&gt;&lt;li&gt;Per-loop swing: swing just one part (Patterning Studio)&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;section class=&quot;features&quot;&gt;&lt;h4&gt;New features&lt;/h4&gt;
+&lt;ul class=&quot;feature-list&quot;&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Undo and redo&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Trigger conditions&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;set a step to play only on certain passes of the loop. Requested by the Patterning community.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Shift&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;move a loop&amp;#x27;s steps one step at a time&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Per-loop swing&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;swing just one part (Patterning Studio)&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;</content>
 </entry>
 <entry>
 <title>Patterning (iPhone) 3.1.2</title>
@@ -271,10 +275,10 @@
 <id>https://olympianoiseco.github.io/patterning-changelog/#p3-3.0.5</id>
 <link href="https://olympianoiseco.github.io/patterning-changelog/p3.html#p3-3.0.5"/>
 <updated>2024-06-20T00:00:00Z</updated>
-<content type="html">&lt;p&gt;New Features :&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;Added Search in Sample Library.&lt;/li&gt;&lt;li&gt;Added  “Lock DrumKit Parameters” option for selectively loading samples, mix, MIDI or FX parameters from a stored drum kit.  Available from the Current Drum Kit drop down menu.  More info in the “Current Drum Kits Menu” section of the user manual.&lt;/li&gt;&lt;/ul&gt;
-&lt;p&gt;Bug Fixes :&lt;/p&gt;
-&lt;ul&gt;&lt;li&gt;Fix issues where duplicate samples may get created when importing a song or drum kit from a file.&lt;/li&gt;&lt;li&gt;Fixed issue that could cause MIDI Clock Send and Receive to not work.&lt;/li&gt;&lt;li&gt;Fixed issue with tempo while using audio export inside AU.&lt;/li&gt;&lt;li&gt;Other performance enhancements and UI tweaks.&lt;/li&gt;&lt;/ul&gt;</content>
+<content type="html">&lt;section class=&quot;features&quot;&gt;&lt;h4&gt;New features&lt;/h4&gt;
+&lt;ul class=&quot;feature-list&quot;&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Added Search in Sample Library.&lt;/strong&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Added  “Lock DrumKit Parameters” option for selectively loading samples, mix, MIDI or FX parameters from a stored drum kit.  Available from the Current Drum Kit drop down menu.  More info in the “Current Drum Kits Menu” section of the user manual.&lt;/strong&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;fixes&quot;&gt;&lt;h4&gt;Bug fixes&lt;/h4&gt;
+&lt;ul&gt;&lt;li&gt;Fix issues where duplicate samples may get created when importing a song or drum kit from a file.&lt;/li&gt;&lt;li&gt;Fixed issue that could cause MIDI Clock Send and Receive to not work.&lt;/li&gt;&lt;li&gt;Fixed issue with tempo while using audio export inside AU.&lt;/li&gt;&lt;li&gt;Other performance enhancements and UI tweaks.&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;</content>
 </entry>
 <entry>
 <title>Patterning 3 3.0.4</title>
