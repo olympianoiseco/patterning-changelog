@@ -1,6 +1,20 @@
 [
  {
   "app": "p3",
+  "version": "3.3.1",
+  "released": "2026-12-02",
+  "notes": "NEW FEATURES\n• Edit all active steps: give every active step the same velocity, pan or trigger condition in one move. Double-tap a step and drag in or out.\n• Edit a range of steps: change a run of neighbouring steps together. Double-tap a step and drag around the wheel to pick them, then in or out to set them.\n• Edit selected steps: pick any steps you like and change them together. Hold one, then tap the others with a second finger.\n• Featured kit notifications: after you download a Cloud Kit, choose to hear when a new featured kit arrives\n• Pen button: new pencil and eraser icons\n\nBUG FIXES\n• The app and the plugin open faster, and large songs restore more quickly in a host\n• Fixed an issue where changing your audio output (headphones or an audio interface) could stop Patterning or change its pitch\n• Fixed a crash that could happen when switching drum kits while a track is sending MIDI\n• Fixed a crash that could happen when launching a timeline right after a song loads\n• Fixed a crash that could happen when tapping the drum kit menu as it closes\n• Fixed a crash that could happen when sending MIDI clock through Patterning\n• Smoother scrolling in pattern lists on songs with many patterns\n• Fixed an issue where the plugin could stop responding when MIDI devices change, with several copies in one host\n• Fixed an issue where the plugin could run out of memory when a host stops its audio\n• Focus mode: only the selected track dims steps skipped by a trigger condition\n• Release notes are now in the File menu, under CONTACT & LINKS",
+  "popup": true
+ },
+ {
+  "app": "ps",
+  "version": "3.3.1",
+  "released": "2026-12-02",
+  "notes": "NEW FEATURES\n• Edit all active steps: give every active step the same velocity, pan or trigger condition in one move. Double-tap a step and drag in or out.\n• Edit a range of steps: change a run of neighbouring steps together. Double-tap a step and drag around the ring to pick them, then in or out to set them.\n• Edit selected steps: pick any steps you like and change them together. Hold one, then tap the others with a second finger.\n• MIDI Gate Length: set how long each step's MIDI note is held, on the Layers tab\n• Featured kit notifications: after you download a Cloud Kit, choose to hear when a new featured kit arrives\n\nBUG FIXES\n• Fixed an issue where changing your audio output (headphones or an audio interface) could stop Patterning or change its pitch\n• Fixed an issue that could cause crackling after locking the phone or switching apps\n• Fixed an issue where Control Center could take more than one swipe to open\n• Fixed an issue where a song could fail to reopen after closing the app\n• Fixed a crash that could happen when switching drum kits while a track is sending MIDI\n• Fixed a crash that could happen when launching a timeline right after a song loads\n• Fixed an issue where the plugin could stop responding when MIDI devices change, with several copies in one host\n• The Layers tab reopens on the layer you last edited\n• The (i) next to SHIFT now opens its info card\n• Focus mode: only the selected track dims steps skipped by a trigger condition\n• Release notes are now in More, under CONNECT",
+  "popup": true
+ },
+ {
+  "app": "p3",
   "version": "3.3",
   "released": "2026-11-10",
   "notes": "NEW FEATURES\n• Trigger conditions: set a step to play only on certain passes of the loop. Requested by the Patterning community.\n• Undo and redo, with a history of your changes\n• Shift: move a loop's steps one step at a time\n• Full screen: switch patterns from a row of tiles with mini previews\n• Pattern previews in the PATTERNS and TIMELINE editors and on the record pads\n• Mixer: a moving pulse line for each track\n• Pen tools: tap to switch between pen and eraser, touch and hold for pen echo\n\nBUG FIXES\n• Samples in Dropbox or iCloud folders now download before they load\n• Plugins: Fill plays every time, several instances stay in time, and host parameters read correctly"

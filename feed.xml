@@ -4,8 +4,28 @@
 <id>https://olympianoiseco.github.io/patterning-changelog/</id>
 <link href="https://olympianoiseco.github.io/patterning-changelog/"/>
 <link rel="self" href="https://olympianoiseco.github.io/patterning-changelog/feed.xml"/>
-<updated>2026-11-10T00:00:00Z</updated>
+<updated>2026-12-02T00:00:00Z</updated>
 <author><name>Olympia Noise Co</name></author>
+<entry>
+<title>Patterning 3 3.3.1</title>
+<id>https://olympianoiseco.github.io/patterning-changelog/#p3-3.3.1</id>
+<link href="https://olympianoiseco.github.io/patterning-changelog/p3.html#p3-3.3.1"/>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;section class=&quot;features&quot;&gt;&lt;h4&gt;New features&lt;/h4&gt;
+&lt;ul class=&quot;feature-list&quot;&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Edit all active steps&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;give every active step the same velocity, pan or trigger condition in one move. Double-tap a step and drag in or out.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Edit a range of steps&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;change a run of neighbouring steps together. Double-tap a step and drag around the wheel to pick them, then in or out to set them.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Edit selected steps&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;pick any steps you like and change them together. Hold one, then tap the others with a second finger.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Featured kit notifications&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;after you download a Cloud Kit, choose to hear when a new featured kit arrives&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Pen button&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;new pencil and eraser icons&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;fixes&quot;&gt;&lt;h4&gt;Bug fixes&lt;/h4&gt;
+&lt;ul&gt;&lt;li&gt;The app and the plugin open faster, and large songs restore more quickly in a host&lt;/li&gt;&lt;li&gt;Fixed an issue where changing your audio output (headphones or an audio interface) could stop Patterning or change its pitch&lt;/li&gt;&lt;li&gt;Fixed a crash that could happen when switching drum kits while a track is sending MIDI&lt;/li&gt;&lt;li&gt;Fixed a crash that could happen when launching a timeline right after a song loads&lt;/li&gt;&lt;li&gt;Fixed a crash that could happen when tapping the drum kit menu as it closes&lt;/li&gt;&lt;li&gt;Fixed a crash that could happen when sending MIDI clock through Patterning&lt;/li&gt;&lt;li&gt;Smoother scrolling in pattern lists on songs with many patterns&lt;/li&gt;&lt;li&gt;Fixed an issue where the plugin could stop responding when MIDI devices change, with several copies in one host&lt;/li&gt;&lt;li&gt;Fixed an issue where the plugin could run out of memory when a host stops its audio&lt;/li&gt;&lt;li&gt;Focus mode: only the selected track dims steps skipped by a trigger condition&lt;/li&gt;&lt;li&gt;Release notes are now in the File menu, under CONTACT &amp;amp; LINKS&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;</content>
+</entry>
+<entry>
+<title>Patterning (iPhone) 3.3.1</title>
+<id>https://olympianoiseco.github.io/patterning-changelog/#ps-3.3.1</id>
+<link href="https://olympianoiseco.github.io/patterning-changelog/ps.html#ps-3.3.1"/>
+<updated>2026-12-02T00:00:00Z</updated>
+<content type="html">&lt;section class=&quot;features&quot;&gt;&lt;h4&gt;New features&lt;/h4&gt;
+&lt;ul class=&quot;feature-list&quot;&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Edit all active steps&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;give every active step the same velocity, pan or trigger condition in one move. Double-tap a step and drag in or out.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Edit a range of steps&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;change a run of neighbouring steps together. Double-tap a step and drag around the ring to pick them, then in or out to set them.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Edit selected steps&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;pick any steps you like and change them together. Hold one, then tap the others with a second finger.&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;MIDI Gate Length&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;set how long each step&amp;#x27;s MIDI note is held, on the Layers tab&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;strong class=&quot;name&quot;&gt;Featured kit notifications&lt;/strong&gt;&lt;span class=&quot;sep&quot;&gt;: &lt;/span&gt;&lt;span class=&quot;desc&quot;&gt;after you download a Cloud Kit, choose to hear when a new featured kit arrives&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;
+&lt;section class=&quot;fixes&quot;&gt;&lt;h4&gt;Bug fixes&lt;/h4&gt;
+&lt;ul&gt;&lt;li&gt;Fixed an issue where changing your audio output (headphones or an audio interface) could stop Patterning or change its pitch&lt;/li&gt;&lt;li&gt;Fixed an issue that could cause crackling after locking the phone or switching apps&lt;/li&gt;&lt;li&gt;Fixed an issue where Control Center could take more than one swipe to open&lt;/li&gt;&lt;li&gt;Fixed an issue where a song could fail to reopen after closing the app&lt;/li&gt;&lt;li&gt;Fixed a crash that could happen when switching drum kits while a track is sending MIDI&lt;/li&gt;&lt;li&gt;Fixed a crash that could happen when launching a timeline right after a song loads&lt;/li&gt;&lt;li&gt;Fixed an issue where the plugin could stop responding when MIDI devices change, with several copies in one host&lt;/li&gt;&lt;li&gt;The Layers tab reopens on the layer you last edited&lt;/li&gt;&lt;li&gt;The (i) next to SHIFT now opens its info card&lt;/li&gt;&lt;li&gt;Focus mode: only the selected track dims steps skipped by a trigger condition&lt;/li&gt;&lt;li&gt;Release notes are now in More, under CONNECT&lt;/li&gt;&lt;/ul&gt;&lt;/section&gt;</content>
+</entry>
 <entry>
 <title>Patterning 3 3.3</title>
 <id>https://olympianoiseco.github.io/patterning-changelog/#p3-3.3</id>
@@ -380,19 +400,5 @@
 <link href="https://olympianoiseco.github.io/patterning-changelog/patterning-2.html#patterning-2-2.2.15"/>
 <updated>2022-08-19T00:00:00Z</updated>
 <content type="html">&lt;p&gt;Minor layout changes.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Patterning 2 2.2.14</title>
-<id>https://olympianoiseco.github.io/patterning-changelog/#patterning-2-2.2.14</id>
-<link href="https://olympianoiseco.github.io/patterning-changelog/patterning-2.html#patterning-2-2.2.14"/>
-<updated>2022-08-16T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Fixes layout issues on iPad mini.&lt;/p&gt;</content>
-</entry>
-<entry>
-<title>Patterning 2 2.2.13</title>
-<id>https://olympianoiseco.github.io/patterning-changelog/#patterning-2-2.2.13</id>
-<link href="https://olympianoiseco.github.io/patterning-changelog/patterning-2.html#patterning-2-2.2.13"/>
-<updated>2022-07-22T00:00:00Z</updated>
-<content type="html">&lt;p&gt;Updates to Dropbox log in / log out.&lt;/p&gt;</content>
 </entry>
 </feed>
